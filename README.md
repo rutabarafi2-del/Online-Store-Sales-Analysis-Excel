@@ -36,40 +36,61 @@ The project dataset contains **31,047 records and 21 columns**.
 
 **Tools & Technologies**
 
-**Tool & Purpose **
+***Microsoft Excel**
 
-| Microsoft Excel | Data analysis and dashboard creation |
-| Pivot Tables | Summarizing and grouping sales data |
-| Pivot Charts | Visualizing business performance |
-| Excel Formulas | Supporting calculations and analysis |
-| Data Visualization | Presenting business insights |
+Used for data analysis and dashboard creation.
 
-**Project Workflow**
+Organized and summarized sales records.
 
-flowchart TD
-    A["Raw Sales Dataset"] --> B["Data Understanding"]
-    B --> C["Data Quality Review"]
-    C --> D["Excel Analysis"]
-    D --> E["Pivot Tables"]
-    E --> F["Pivot Charts"]
-    F --> G["Dashboard Development"]
-    G --> H["Business Insights"]
-    H --> I["Recommendations"]
+**Pivot Tables**
+
+Summarized sales data.
+
+Compared sales across categories, channels, customers, and locations.
+
+**Pivot Charts**
+
+Visualized sales performance.
+
+Presented analytical results through charts.
+
+**Excel Formulas**
+
+Supported calculations and data analysis.
+
+**Data Visualization**
+
+Converted business data into meaningful visual insights.
 
 **Key Business Insights**
 
 Based on the available dataset:
 
-| KPI / Business Metric | Result |
+**Overall Performance**
 
-| Total Records | 31,047 |
-| Total Recorded Amount | PKR 21,176,377 |
-| Highest Sales Channel | Daraz |
-| Daraz Recorded Amount | PKR 7,643,442 |
-| Highest Product Category | SET |
-| SET Recorded Amount | PKR 10,507,546 |
-| Highest Sales State | Punjab |
-| Punjab Recorded Amount | PKR 9,851,041 |
+Total Records: 31,047
+Total Recorded Sales Amount: PKR 21,176,377
+
+**Sales Channel Performance**
+
+Highest Sales Channel: Daraz
+Daraz Recorded Sales Amount: PKR 7,643,442
+
+**Product Category Performance**
+
+Highest Product Category: SET
+SET Recorded Sales Amount: PKR 10,507,546
+
+**Geographical Performance**
+
+Highest Sales State: Punjab
+Punjab Recorded Sales Amount: PKR 9,851,041
+
+These findings help understand which sales channels, product categories, and geographical regions contribute most to the recorded sales amount.
+
+**Project Workflow**
+
+<img width="650" height="350" alt="Online Store Sales Workflow" src="https://github.com/user-attachments/assets/c653a728-66a6-46b9-a052-a86d9354bac5" />
 
 **What You Learned**
 
